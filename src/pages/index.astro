@@ -1,16 +1,33 @@
 ---
-
+import DVDLogo from '../components/DVDLogo.astro';
+import Stats from '../components/Stats.astro';
+import '../styles/global.css';
 ---
 
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Bouncing DVD Logo</title>
+  </head>
+  <body>
+    <div id="container">
+      <div id="dvd-logo">
+        <DVDLogo />
+      </div>
+      <Stats />
+    </div>
+
+    <script>
+      import { initAnimation } from '../scripts/animation.js';
+
+      // Initialize animation when DOM is ready
+      document.addEventListener('DOMContentLoaded', () => {
+        initAnimation();
+      });
+    </script>
+  </body>
 </html>

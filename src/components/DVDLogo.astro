@@ -1,0 +1,7 @@
+---
+// Randomly select one of the 7 DVD logos
+const logoNumber = Math.floor(Math.random() * 7) + 1;
+const logoPath = `/dvdlogo-0${logoNumber}.svg`;
+---
+
+<img src={logoPath} alt="DVD Logo" id="dvd-svg" />
